@@ -1,9 +1,37 @@
+# Keep the build context small and keep secrets out of the image.
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Version control and editors
 .git
+.gitignore
+.github
+.vscode
+.idea
+
+# Python caches and virtual environments
 .venv
+venv
 __pycache__
+*.pyc
+.pytest_cache
+.coverage
+htmlcov
+
+# Not needed to RUN the API
 tests
 docs
 http
 scripts
-.coverage
-.env
+observability
+*.md
+pytest.ini
+requirements-dev.txt
+
+# Docker files themselves
+Dockerfile
+docker-compose*.yml
+.dockerignore

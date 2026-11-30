@@ -1,0 +1,46 @@
+# Run the PUBLISHED image from Docker Hub (no source code or build needed).
+#
+#   $env:DOCKERHUB_USER = "your-dockerhub-username"     # PowerShell; then:
+#   docker compose -f docker-compose.hub.yml up -d
+#   docker compose -f docker-compose.hub.yml down
+#
+# Pin a version instead of "latest":  $env:TAG = "v1.0.0"
+# API: http://localhost:8000/docs
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-boutique}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-boutique}
+      POSTGRES_DB: ${POSTGRES_DB:-boutique}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    restart: unless-stopped
+
+  api:
+    image: ${DOCKERHUB_USER:?set DOCKERHUB_USER to your Docker Hub username}/boutique-api:${TAG:-latest}
+    pull_policy: always
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-boutique}:${POSTGRES_PASSWORD:-boutique}@db:5432/${POSTGRES_DB:-boutique}
+      OTEL_ENABLED: "false"        # telemetry is optional; see the GitHub repo for the full observability stack
+    ports:
+      - "8000:8000"
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    read_only: true
+    tmpfs:
+      - /tmp
+    restart: unless-stopped
+
+volumes:
+  pgdata:

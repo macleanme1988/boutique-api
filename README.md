@@ -32,6 +32,14 @@ docker compose exec api python -m app.seed    # optional: 3 categories, 8 produc
 * Generate demo traffic: `docker compose --profile tools run --rm traffic`.
 * **Step-by-step evidence capture: [`docs/OBSERVABILITY_EVIDENCE_GUIDE.md`](docs/OBSERVABILITY_EVIDENCE_GUIDE.md)**
 
+## Docker image (Docker Hub)
+
+* `Dockerfile`: multi-stage build, non-root user (uid 10001), `HEALTHCHECK`, OCI labels. `.dockerignore` keeps secrets and tests out.
+* Release (build, Docker Scout scan, tag `vX.Y.Z` + `latest`, push): `.\scripts\release.ps1 -User <dockerhub-user> -Version v1.0.0`
+* Run the published image: `docker compose -f docker-compose.hub.yml up -d` (needs `$env:DOCKERHUB_USER`).
+* Text for the Docker Hub overview page: `docs/DOCKERHUB_README.md`.
+* **Step-by-step evidence capture: [`docs/DOCKER_HUB_GUIDE.md`](docs/DOCKER_HUB_GUIDE.md)**
+
 ## Run locally without Docker
 
 ```bash

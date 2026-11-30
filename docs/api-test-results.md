@@ -1,6 +1,6 @@
 # Live API test results
 
-Server: `http://127.0.0.1:8000` · Database: PostgreSQL · Run: 2026-11-17 11:06 UTC
+Server: `http://host.docker.internal:8000` · Database: PostgreSQL · Run: 2026-11-30 01:08 UTC
 
 **27/27 checks passed**
 
@@ -20,10 +20,10 @@ Server: `http://127.0.0.1:8000` · Database: PostgreSQL · Run: 2026-11-17 11:06
 | 12 | Place order (reserves stock) | `POST /orders` | 201 | 201 | PASS |
 | 13 | Stock reduced by the order | `GET /products/9` | 200 | 200 | PASS |
 | 14 | Order for more than available is refused | `POST /orders` | 409 | 409 | PASS |
-| 15 | Cannot skip order states | `PUT /orders/1` | 409 | 409 | PASS |
-| 16 | Confirm order | `PUT /orders/1` | 200 | 200 | PASS |
-| 17 | Cannot delete a confirmed order | `DELETE /orders/1` | 409 | 409 | PASS |
-| 18 | Cancel order | `PUT /orders/1` | 200 | 200 | PASS |
+| 15 | Cannot skip order states | `PUT /orders/268` | 409 | 409 | PASS |
+| 16 | Confirm order | `PUT /orders/268` | 200 | 200 | PASS |
+| 17 | Cannot delete a confirmed order | `DELETE /orders/268` | 409 | 409 | PASS |
+| 18 | Cancel order | `PUT /orders/268` | 200 | 200 | PASS |
 | 19 | Cancelling returned the stock | `GET /products/9` | 200 | 200 | PASS |
 | 20 | Restock +20 | `POST /products/9/stock` | 200 | 200 | PASS |
 | 21 | Over-removal refused | `POST /products/9/stock` | 409 | 409 | PASS |
@@ -52,7 +52,7 @@ Server: `http://127.0.0.1:8000` · Database: PostgreSQL · Run: 2026-11-17 11:06
   "name": "Live Test Knitwear",
   "description": "Created by the live test",
   "id": 4,
-  "created_at": "2026-11-17T11:06:24.294209Z"
+  "created_at": "2026-11-30T01:08:08.026925Z"
 }
 ```
 
@@ -77,8 +77,8 @@ Server: `http://127.0.0.1:8000` · Database: PostgreSQL · Run: 2026-11-17 11:06
   "is_active": true,
   "id": 9,
   "stock_quantity": 5,
-  "created_at": "2026-11-17T11:06:24.307472Z",
-  "updated_at": "2026-11-17T11:06:24.307472Z",
+  "created_at": "2026-11-30T01:08:08.492780Z",
+  "updated_at": "2026-11-30T01:08:08.492780Z",
   "is_low_stock": true
 }
 ```
@@ -125,8 +125,8 @@ Server: `http://127.0.0.1:8000` · Database: PostgreSQL · Run: 2026-11-17 11:06
   "is_active": true,
   "id": 9,
   "stock_quantity": 5,
-  "created_at": "2026-11-17T11:06:24.307472Z",
-  "updated_at": "2026-11-17T11:06:24.307472Z",
+  "created_at": "2026-11-30T01:08:08.492780Z",
+  "updated_at": "2026-11-30T01:08:08.492780Z",
   "is_low_stock": true
 }
 ```
@@ -144,8 +144,8 @@ Server: `http://127.0.0.1:8000` · Database: PostgreSQL · Run: 2026-11-17 11:06
   "is_active": true,
   "id": 9,
   "stock_quantity": 5,
-  "created_at": "2026-11-17T11:06:24.307472Z",
-  "updated_at": "2026-11-17T11:06:24.325895Z",
+  "created_at": "2026-11-30T01:08:08.492780Z",
+  "updated_at": "2026-11-30T01:08:08.943083Z",
   "is_low_stock": false
 }
 ```
@@ -164,8 +164,8 @@ Server: `http://127.0.0.1:8000` · Database: PostgreSQL · Run: 2026-11-17 11:06
     "is_active": true,
     "id": 9,
     "stock_quantity": 5,
-    "created_at": "2026-11-17T11:06:24.307472Z",
-    "updated_at": "2026-11-17T11:06:24.325895Z",
+    "created_at": "2026-11-30T01:08:08.492780Z",
+    "updated_at": "2026-11-30T01:08:08.943083Z",
     "is_low_stock": false
   }
 ]
@@ -188,8 +188,8 @@ Server: `http://127.0.0.1:8000` · Database: PostgreSQL · Run: 2026-11-17 11:06
       "is_active": true,
       "id": 9,
       "stock_quantity": 5,
-      "created_at": "2026-11-17T11:06:24.307472Z",
-      "updated_at": "2026-11-17T11:06:24.325895Z",
+      "created_at": "2026-11-30T01:08:08.492780Z",
+      "updated_at": "2026-11-30T01:08:08.943083Z",
       "is_low_stock": false
     }
   ],
@@ -219,7 +219,7 @@ Server: `http://127.0.0.1:8000` · Database: PostgreSQL · Run: 2026-11-17 11:06
 `POST /orders` → **201** (expected 201)
 ```json
 {
-  "id": 1,
+  "id": 268,
   "customer_name": "Ama Mensah",
   "customer_email": "ama@example.com",
   "shipping_address": "12 Market Road, Bolgatanga",
@@ -234,8 +234,8 @@ Server: `http://127.0.0.1:8000` · Database: PostgreSQL · Run: 2026-11-17 11:06
       "line_total": "198.00"
     }
   ],
-  "created_at": "2026-11-17T11:06:24.349311Z",
-  "updated_at": "2026-11-17T11:06:24.349311Z"
+  "created_at": "2026-11-30T01:08:09.191509Z",
+  "updated_at": "2026-11-30T01:08:09.191509Z"
 }
 ```
 
@@ -252,8 +252,8 @@ Server: `http://127.0.0.1:8000` · Database: PostgreSQL · Run: 2026-11-17 11:06
   "is_active": true,
   "id": 9,
   "stock_quantity": 3,
-  "created_at": "2026-11-17T11:06:24.307472Z",
-  "updated_at": "2026-11-17T11:06:24.349311Z",
+  "created_at": "2026-11-30T01:08:08.492780Z",
+  "updated_at": "2026-11-30T01:08:09.191509Z",
   "is_low_stock": false
 }
 ```
@@ -267,7 +267,7 @@ Server: `http://127.0.0.1:8000` · Database: PostgreSQL · Run: 2026-11-17 11:06
 ```
 
 ### 15. Cannot skip order states
-`PUT /orders/1` → **409** (expected 409)
+`PUT /orders/268` → **409** (expected 409)
 ```json
 {
   "detail": "Cannot move order from pending to delivered; allowed: cancelled, confirmed"
@@ -275,10 +275,10 @@ Server: `http://127.0.0.1:8000` · Database: PostgreSQL · Run: 2026-11-17 11:06
 ```
 
 ### 16. Confirm order
-`PUT /orders/1` → **200** (expected 200)
+`PUT /orders/268` → **200** (expected 200)
 ```json
 {
-  "id": 1,
+  "id": 268,
   "customer_name": "Ama Mensah",
   "customer_email": "ama@example.com",
   "shipping_address": null,
@@ -293,24 +293,24 @@ Server: `http://127.0.0.1:8000` · Database: PostgreSQL · Run: 2026-11-17 11:06
       "line_total": "198.00"
     }
   ],
-  "created_at": "2026-11-17T11:06:24.349311Z",
-  "updated_at": "2026-11-17T11:06:24.383260Z"
+  "created_at": "2026-11-30T01:08:09.191509Z",
+  "updated_at": "2026-11-30T01:08:09.673201Z"
 }
 ```
 
 ### 17. Cannot delete a confirmed order
-`DELETE /orders/1` → **409** (expected 409)
+`DELETE /orders/268` → **409** (expected 409)
 ```json
 {
-  "detail": "Order 1 is confirmed; cancel it first or keep it for the records"
+  "detail": "Order 268 is confirmed; cancel it first or keep it for the records"
 }
 ```
 
 ### 18. Cancel order
-`PUT /orders/1` → **200** (expected 200)
+`PUT /orders/268` → **200** (expected 200)
 ```json
 {
-  "id": 1,
+  "id": 268,
   "customer_name": "Ama Mensah",
   "customer_email": "ama@example.com",
   "shipping_address": null,
@@ -325,8 +325,8 @@ Server: `http://127.0.0.1:8000` · Database: PostgreSQL · Run: 2026-11-17 11:06
       "line_total": "198.00"
     }
   ],
-  "created_at": "2026-11-17T11:06:24.349311Z",
-  "updated_at": "2026-11-17T11:06:24.396688Z"
+  "created_at": "2026-11-30T01:08:09.191509Z",
+  "updated_at": "2026-11-30T01:08:09.751743Z"
 }
 ```
 
@@ -343,8 +343,8 @@ Server: `http://127.0.0.1:8000` · Database: PostgreSQL · Run: 2026-11-17 11:06
   "is_active": true,
   "id": 9,
   "stock_quantity": 5,
-  "created_at": "2026-11-17T11:06:24.307472Z",
-  "updated_at": "2026-11-17T11:06:24.396688Z",
+  "created_at": "2026-11-30T01:08:08.492780Z",
+  "updated_at": "2026-11-30T01:08:09.751743Z",
   "is_low_stock": false
 }
 ```
@@ -362,8 +362,8 @@ Server: `http://127.0.0.1:8000` · Database: PostgreSQL · Run: 2026-11-17 11:06
   "is_active": true,
   "id": 9,
   "stock_quantity": 25,
-  "created_at": "2026-11-17T11:06:24.307472Z",
-  "updated_at": "2026-11-17T11:06:24.408228Z",
+  "created_at": "2026-11-30T01:08:08.492780Z",
+  "updated_at": "2026-11-30T01:08:09.835814Z",
   "is_low_stock": false
 }
 ```
@@ -381,36 +381,36 @@ Server: `http://127.0.0.1:8000` · Database: PostgreSQL · Run: 2026-11-17 11:06
 ```json
 [
   {
-    "id": 11,
+    "id": 640,
     "product_id": 9,
     "change": 20,
     "reason": "Supplier delivery",
     "order_id": null,
-    "created_at": "2026-11-17T11:06:24.408228Z"
+    "created_at": "2026-11-30T01:08:09.835814Z"
   },
   {
-    "id": 10,
+    "id": 639,
     "product_id": 9,
     "change": 2,
     "reason": "Order cancelled",
-    "order_id": 1,
-    "created_at": "2026-11-17T11:06:24.396688Z"
+    "order_id": 268,
+    "created_at": "2026-11-30T01:08:09.751743Z"
   },
   {
-    "id": 9,
+    "id": 638,
     "product_id": 9,
     "change": -2,
     "reason": "Order placed",
-    "order_id": 1,
-    "created_at": "2026-11-17T11:06:24.349311Z"
+    "order_id": 268,
+    "created_at": "2026-11-30T01:08:09.191509Z"
   },
   {
-    "id": 8,
+    "id": 637,
     "product_id": 9,
     "change": 5,
     "reason": "Opening stock",
     "order_id": null,
-    "created_at": "2026-11-17T11:06:24.307472Z"
+    "created_at": "2026-11-30T01:08:08.492780Z"
   }
 ]
 ```
@@ -418,36 +418,7 @@ Server: `http://127.0.0.1:8000` · Database: PostgreSQL · Run: 2026-11-17 11:06
 ### 23. Low-stock report
 `GET /products/low-stock` → **200** (expected 200)
 ```json
-[
-  {
-    "sku": "ACC-003",
-    "name": "Silk Scarf",
-    "description": "Printed silk, 90cm square",
-    "price": "28.00",
-    "category_id": 3,
-    "low_stock_threshold": 5,
-    "is_active": true,
-    "id": 8,
-    "stock_quantity": 0,
-    "created_at": "2026-11-17T11:06:20.031956Z",
-    "updated_at": "2026-11-17T11:06:20.031956Z",
-    "is_low_stock": true
-  },
-  {
-    "sku": "TOP-002",
-    "name": "Cotton Peplum Blouse",
-    "description": "Soft cotton with peplum hem",
-    "price": "39.00",
-    "category_id": 2,
-    "low_stock_threshold": 5,
-    "is_active": true,
-    "id": 5,
-    "stock_quantity": 3,
-    "created_at": "2026-11-17T11:06:20.031956Z",
-    "updated_at": "2026-11-17T11:06:20.031956Z",
-    "is_low_stock": true
-  }
-]
+[]
 ```
 
 ### 24. Set up scarce stock
@@ -463,8 +434,8 @@ Server: `http://127.0.0.1:8000` · Database: PostgreSQL · Run: 2026-11-17 11:06
   "is_active": true,
   "id": 9,
   "stock_quantity": 3,
-  "created_at": "2026-11-17T11:06:24.307472Z",
-  "updated_at": "2026-11-17T11:06:24.423230Z",
+  "created_at": "2026-11-30T01:08:08.492780Z",
+  "updated_at": "2026-11-30T01:08:10.053913Z",
   "is_low_stock": false
 }
 ```

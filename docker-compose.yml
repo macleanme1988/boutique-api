@@ -25,7 +25,19 @@ services:
     # No "ports:" on purpose: only the API container can reach the database.
 
   api:
-    build: .
+    build:
+      context: .
+      args:
+        VERSION: ${TAG:-dev}
+    image: ${DOCKERHUB_USER:-local}/boutique-api:${TAG:-latest}   # the name this image is built (and published) under
+    # Container hardening: no privilege escalation, no Linux capabilities, read-only filesystem.
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    read_only: true
+    tmpfs:
+      - /tmp
     depends_on:
       db:
         condition: service_healthy
