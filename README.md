@@ -40,6 +40,12 @@ docker compose exec api python -m app.seed    # optional: 3 categories, 8 produc
 * Text for the Docker Hub overview page: `docs/DOCKERHUB_README.md`.
 * **Step-by-step evidence capture: [`docs/DOCKER_HUB_GUIDE.md`](docs/DOCKER_HUB_GUIDE.md)**
 
+## Deploy on Linux and Windows VMs (comparative study)
+
+* `deploy/`: one `docker-compose.yml` and `.env` for both machines, plus scripts: `linux/install-docker.sh`, `linux/deploy.sh`, `linux/verify.sh`, `windows/install-docker.ps1`, `windows/deploy.ps1`, `windows/verify.ps1`.
+* Each `verify` script writes a `key=value` report; `python deploy/compare_reports.py <linux report> <windows report>` compares them.
+* **Step-by-step: [`docs/DEPLOYMENT_GUIDE.md`](docs/DEPLOYMENT_GUIDE.md)** · **Study and ablation experiments: [`docs/DEPLOYMENT_STUDY.md`](docs/DEPLOYMENT_STUDY.md)**
+
 ## Run locally without Docker
 
 ```bash

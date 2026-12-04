@@ -1,0 +1,12 @@
+# Keep line endings identical on Windows and Linux.
+# Windows Git converts text files to CRLF by default; CRLF breaks shell scripts and .env values on Linux.
+* text=auto
+*.sh      text eol=lf
+*.yml     text eol=lf
+*.yaml    text eol=lf
+*.env     text eol=lf
+.env*     text eol=lf
+Dockerfile text eol=lf
+*.py      text eol=lf
+*.ps1     text eol=lf
+*.png     binary

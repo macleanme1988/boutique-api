@@ -1,0 +1,8 @@
+# OPTIONAL tuning for the WSL2 utility VM that Docker Desktop runs in.
+# Install by copying to  %USERPROFILE%\.wslconfig  then run:  wsl --shutdown   and restart Docker Desktop.
+# Without this file WSL2 may take up to 50% of the Windows RAM (documented default) and all logical CPUs.
+# On a 4 GB VM that means about 2 GB for containers, which is the baseline measured in the ablation study.
+[wsl2]
+memory=3GB
+processors=2
+swap=1GB

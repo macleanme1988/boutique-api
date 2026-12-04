@@ -6,3 +6,6 @@ __pycache__/
 .pytest_cache/
 *.db
 nohup.out
+
+# deployment: real secrets never committed
+deploy/.env
