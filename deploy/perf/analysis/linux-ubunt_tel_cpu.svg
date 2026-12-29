@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 400" font-family="Arial,sans-serif" font-size="12">
+<rect width="820" height="400" fill="white"/>
+<text x="410.0" y="24" text-anchor="middle" font-size="16" font-weight="bold">linux-ubunt: CPU of API + collector</text>
+<text x="16" y="180.0" transform="rotate(-90 16 180.0)" text-anchor="middle">CPU % (100 = one core)</text>
+<line x1="70" y1="310.0" x2="800" y2="310.0" stroke="#ddd"/><text x="64" y="314.0" text-anchor="end">0</text>
+<line x1="70" y1="258.0" x2="800" y2="258.0" stroke="#ddd"/><text x="64" y="262.0" text-anchor="end">22.85</text>
+<line x1="70" y1="206.0" x2="800" y2="206.0" stroke="#ddd"/><text x="64" y="210.0" text-anchor="end">45.7</text>
+<line x1="70" y1="154.0" x2="800" y2="154.0" stroke="#ddd"/><text x="64" y="158.0" text-anchor="end">68.55</text>
+<line x1="70" y1="102.0" x2="800" y2="102.0" stroke="#ddd"/><text x="64" y="106.0" text-anchor="end">91.4</text>
+<line x1="70" y1="50.0" x2="800" y2="50.0" stroke="#ddd"/><text x="64" y="54.0" text-anchor="end">114.2</text>
+<rect x="80.4" y="104.4" width="81.4" height="205.6" fill="#4e79a7"/>
+<text x="122.1" y="326" text-anchor="middle">OFF</text>
+<rect x="184.7" y="84.1" width="81.4" height="225.9" fill="#4e79a7"/>
+<text x="226.4" y="326" text-anchor="middle">100% short</text>
+<rect x="289.0" y="83.9" width="81.4" height="226.1" fill="#4e79a7"/>
+<text x="330.7" y="326" text-anchor="middle">100% long</text>
+<rect x="393.3" y="87.4" width="81.4" height="222.6" fill="#4e79a7"/>
+<text x="435.0" y="326" text-anchor="middle">10% short</text>
+<rect x="497.6" y="91.1" width="81.4" height="218.9" fill="#4e79a7"/>
+<text x="539.3" y="326" text-anchor="middle">10% long</text>
+<rect x="601.9" y="87.8" width="81.4" height="222.2" fill="#4e79a7"/>
+<text x="643.6" y="326" text-anchor="middle">1% short</text>
+<rect x="706.1" y="88.2" width="81.4" height="221.8" fill="#4e79a7"/>
+<text x="747.9" y="326" text-anchor="middle">1% long</text>
+<rect x="70" y="370" width="12" height="12" fill="#4e79a7"/><text x="88" y="380">CPU of API + collector</text>
+</svg>

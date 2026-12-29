@@ -1,0 +1,34 @@
+# OpenTelemetry Collector used ONLY for the Task 5 overhead benchmark.
+# It receives everything the app exports and throws it away (nop exporter), so the benchmark measures the cost of the
+# application's own instrumentation and export, not the cost of Prometheus/Tempo/Loki/Grafana behind a real collector.
+receivers:
+  otlp:
+    protocols:
+      grpc:
+        endpoint: 0.0.0.0:4317
+
+processors:
+  batch: {}
+
+exporters:
+  nop: {}
+
+service:
+  telemetry:
+    metrics:
+      level: none
+    logs:
+      level: warn
+  pipelines:
+    traces:
+      receivers: [otlp]
+      processors: [batch]
+      exporters: [nop]
+    metrics:
+      receivers: [otlp]
+      processors: [batch]
+      exporters: [nop]
+    logs:
+      receivers: [otlp]
+      processors: [batch]
+      exporters: [nop]

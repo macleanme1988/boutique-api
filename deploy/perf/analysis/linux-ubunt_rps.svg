@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 400" font-family="Arial,sans-serif" font-size="12">
+<rect width="820" height="400" fill="white"/>
+<text x="410.0" y="24" text-anchor="middle" font-size="16" font-weight="bold">linux-ubunt: Throughput</text>
+<text x="16" y="180.0" transform="rotate(-90 16 180.0)" text-anchor="middle">requests per second</text>
+<line x1="70" y1="310.0" x2="800" y2="310.0" stroke="#ddd"/><text x="64" y="314.0" text-anchor="end">0</text>
+<line x1="70" y1="258.0" x2="800" y2="258.0" stroke="#ddd"/><text x="64" y="262.0" text-anchor="end">19.99</text>
+<line x1="70" y1="206.0" x2="800" y2="206.0" stroke="#ddd"/><text x="64" y="210.0" text-anchor="end">39.97</text>
+<line x1="70" y1="154.0" x2="800" y2="154.0" stroke="#ddd"/><text x="64" y="158.0" text-anchor="end">59.96</text>
+<line x1="70" y1="102.0" x2="800" y2="102.0" stroke="#ddd"/><text x="64" y="106.0" text-anchor="end">79.94</text>
+<line x1="70" y1="50.0" x2="800" y2="50.0" stroke="#ddd"/><text x="64" y="54.0" text-anchor="end">99.93</text>
+<rect x="80.4" y="83.9" width="81.4" height="226.1" fill="#4e79a7"/>
+<text x="122.1" y="326" text-anchor="middle">OFF</text>
+<rect x="184.7" y="138.1" width="81.4" height="171.9" fill="#4e79a7"/>
+<text x="226.4" y="326" text-anchor="middle">100% short</text>
+<rect x="289.0" y="140.0" width="81.4" height="170.0" fill="#4e79a7"/>
+<text x="330.7" y="326" text-anchor="middle">100% long</text>
+<rect x="393.3" y="126.4" width="81.4" height="183.6" fill="#4e79a7"/>
+<text x="435.0" y="326" text-anchor="middle">10% short</text>
+<rect x="497.6" y="120.4" width="81.4" height="189.6" fill="#4e79a7"/>
+<text x="539.3" y="326" text-anchor="middle">10% long</text>
+<rect x="601.9" y="114.7" width="81.4" height="195.3" fill="#4e79a7"/>
+<text x="643.6" y="326" text-anchor="middle">1% short</text>
+<rect x="706.1" y="117.0" width="81.4" height="193.0" fill="#4e79a7"/>
+<text x="747.9" y="326" text-anchor="middle">1% long</text>
+<rect x="70" y="370" width="12" height="12" fill="#4e79a7"/><text x="88" y="380">Throughput</text>
+</svg>

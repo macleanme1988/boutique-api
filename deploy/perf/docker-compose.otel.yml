@@ -1,0 +1,23 @@
+# Compose override for the Task 5 telemetry-overhead benchmark.
+# Used together with the shared file:  docker compose -f docker-compose.yml -f perf/docker-compose.otel.yml ...
+# The shared docker-compose.yml is NOT edited. All values come from the environment, which the runner scripts set per run.
+services:
+  otel-collector:
+    image: otel/opentelemetry-collector-contrib:0.119.0
+    profiles: ["otel"]            # only started for the "instrumentation ON" runs
+    command: ["--config=/etc/otelcol/config.yaml"]
+    volumes:
+      - ./perf/otel-collector-null.yaml:/etc/otelcol/config.yaml:ro
+    restart: "no"
+
+  api:
+    environment:
+      OTEL_ENABLED: ${OTEL_ENABLED:-false}
+      OTEL_SERVICE_NAME: boutique-api
+      OTEL_EXPORTER_OTLP_ENDPOINT: http://otel-collector:4317
+      OTEL_EXPORTER_OTLP_PROTOCOL: grpc
+      OTEL_TRACES_SAMPLER: ${OTEL_TRACES_SAMPLER:-parentbased_traceidratio}
+      OTEL_TRACES_SAMPLER_ARG: ${OTEL_TRACES_SAMPLER_ARG:-1.0}
+      OTEL_BSP_SCHEDULE_DELAY: ${OTEL_BSP_SCHEDULE_DELAY:-5000}
+      OTEL_BLRP_SCHEDULE_DELAY: ${OTEL_BLRP_SCHEDULE_DELAY:-5000}
+      OTEL_METRIC_EXPORT_INTERVAL: ${OTEL_METRIC_EXPORT_INTERVAL:-5000}

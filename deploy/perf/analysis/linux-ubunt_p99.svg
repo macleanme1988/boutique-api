@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 400" font-family="Arial,sans-serif" font-size="12">
+<rect width="820" height="400" fill="white"/>
+<text x="410.0" y="24" text-anchor="middle" font-size="16" font-weight="bold">linux-ubunt: p99 latency</text>
+<text x="16" y="180.0" transform="rotate(-90 16 180.0)" text-anchor="middle">ms</text>
+<line x1="70" y1="310.0" x2="800" y2="310.0" stroke="#ddd"/><text x="64" y="314.0" text-anchor="end">0</text>
+<line x1="70" y1="258.0" x2="800" y2="258.0" stroke="#ddd"/><text x="64" y="262.0" text-anchor="end">45.97</text>
+<line x1="70" y1="206.0" x2="800" y2="206.0" stroke="#ddd"/><text x="64" y="210.0" text-anchor="end">91.94</text>
+<line x1="70" y1="154.0" x2="800" y2="154.0" stroke="#ddd"/><text x="64" y="158.0" text-anchor="end">137.9</text>
+<line x1="70" y1="102.0" x2="800" y2="102.0" stroke="#ddd"/><text x="64" y="106.0" text-anchor="end">183.9</text>
+<line x1="70" y1="50.0" x2="800" y2="50.0" stroke="#ddd"/><text x="64" y="54.0" text-anchor="end">229.9</text>
+<rect x="80.4" y="141.2" width="81.4" height="168.8" fill="#4e79a7"/>
+<text x="122.1" y="326" text-anchor="middle">OFF</text>
+<rect x="184.7" y="96.9" width="81.4" height="213.1" fill="#4e79a7"/>
+<text x="226.4" y="326" text-anchor="middle">100% short</text>
+<rect x="289.0" y="83.9" width="81.4" height="226.1" fill="#4e79a7"/>
+<text x="330.7" y="326" text-anchor="middle">100% long</text>
+<rect x="393.3" y="113.7" width="81.4" height="196.3" fill="#4e79a7"/>
+<text x="435.0" y="326" text-anchor="middle">10% short</text>
+<rect x="497.6" y="109.3" width="81.4" height="200.7" fill="#4e79a7"/>
+<text x="539.3" y="326" text-anchor="middle">10% long</text>
+<rect x="601.9" y="119.9" width="81.4" height="190.1" fill="#4e79a7"/>
+<text x="643.6" y="326" text-anchor="middle">1% short</text>
+<rect x="706.1" y="109.5" width="81.4" height="200.5" fill="#4e79a7"/>
+<text x="747.9" y="326" text-anchor="middle">1% long</text>
+<rect x="70" y="370" width="12" height="12" fill="#4e79a7"/><text x="88" y="380">p99 latency</text>
+</svg>

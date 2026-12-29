@@ -1,0 +1,10 @@
+# Windows-only override (ablation table A17): the image's built-in health check (5 s timeout) is too tight for the
+# nested-virtualization Windows VM, where a probe took 4 to 19 s. Only the API health check is changed.
+services:
+  api:
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=25)"]
+      interval: 60s
+      timeout: 30s
+      retries: 5
+      start_period: 120s
