@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 400" font-family="Arial,sans-serif" font-size="12">
+<rect width="820" height="400" fill="white"/>
+<text x="410.0" y="24" text-anchor="middle" font-size="16" font-weight="bold">windows-WIN-VM: Throughput loss vs OFF (paired median)</text>
+<text x="16" y="180.0" transform="rotate(-90 16 180.0)" text-anchor="middle">% lower throughput</text>
+<line x1="70" y1="310.0" x2="800" y2="310.0" stroke="#ddd"/><text x="64" y="314.0" text-anchor="end">0</text>
+<line x1="70" y1="258.0" x2="800" y2="258.0" stroke="#ddd"/><text x="64" y="262.0" text-anchor="end">14.25</text>
+<line x1="70" y1="206.0" x2="800" y2="206.0" stroke="#ddd"/><text x="64" y="210.0" text-anchor="end">28.49</text>
+<line x1="70" y1="154.0" x2="800" y2="154.0" stroke="#ddd"/><text x="64" y="158.0" text-anchor="end">42.74</text>
+<line x1="70" y1="102.0" x2="800" y2="102.0" stroke="#ddd"/><text x="64" y="106.0" text-anchor="end">56.98</text>
+<line x1="70" y1="50.0" x2="800" y2="50.0" stroke="#ddd"/><text x="64" y="54.0" text-anchor="end">71.23</text>
+<rect x="82.2" y="83.9" width="95.3" height="226.1" fill="#4e79a7"/>
+<text x="130.8" y="326" text-anchor="middle">100% short</text>
+<rect x="203.8" y="129.1" width="95.3" height="180.9" fill="#4e79a7"/>
+<text x="252.5" y="326" text-anchor="middle">100% long</text>
+<rect x="325.5" y="196.9" width="95.3" height="113.1" fill="#4e79a7"/>
+<text x="374.2" y="326" text-anchor="middle">10% short</text>
+<rect x="447.2" y="200.2" width="95.3" height="109.8" fill="#4e79a7"/>
+<text x="495.8" y="326" text-anchor="middle">10% long</text>
+<rect x="568.8" y="259.9" width="95.3" height="50.1" fill="#4e79a7"/>
+<text x="617.5" y="326" text-anchor="middle">1% short</text>
+<rect x="690.5" y="310.0" width="95.3" height="0.0" fill="#4e79a7"/>
+<text x="739.2" y="326" text-anchor="middle">1% long</text>
+<rect x="70" y="370" width="12" height="12" fill="#4e79a7"/><text x="88" y="380">Throughput loss vs OFF (paired median)</text>
+</svg>

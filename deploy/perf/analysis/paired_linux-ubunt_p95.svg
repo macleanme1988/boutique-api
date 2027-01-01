@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 400" font-family="Arial,sans-serif" font-size="12">
+<rect width="820" height="400" fill="white"/>
+<text x="410.0" y="24" text-anchor="middle" font-size="16" font-weight="bold">linux-ubunt: p95 latency increase vs OFF (paired median)</text>
+<text x="16" y="180.0" transform="rotate(-90 16 180.0)" text-anchor="middle">% higher p95</text>
+<line x1="70" y1="310.0" x2="800" y2="310.0" stroke="#ddd"/><text x="64" y="314.0" text-anchor="end">0</text>
+<line x1="70" y1="258.0" x2="800" y2="258.0" stroke="#ddd"/><text x="64" y="262.0" text-anchor="end">6.27</text>
+<line x1="70" y1="206.0" x2="800" y2="206.0" stroke="#ddd"/><text x="64" y="210.0" text-anchor="end">12.54</text>
+<line x1="70" y1="154.0" x2="800" y2="154.0" stroke="#ddd"/><text x="64" y="158.0" text-anchor="end">18.81</text>
+<line x1="70" y1="102.0" x2="800" y2="102.0" stroke="#ddd"/><text x="64" y="106.0" text-anchor="end">25.08</text>
+<line x1="70" y1="50.0" x2="800" y2="50.0" stroke="#ddd"/><text x="64" y="54.0" text-anchor="end">31.35</text>
+<rect x="82.2" y="87.9" width="95.3" height="222.1" fill="#4e79a7"/>
+<text x="130.8" y="326" text-anchor="middle">100% short</text>
+<rect x="203.8" y="83.9" width="95.3" height="226.1" fill="#4e79a7"/>
+<text x="252.5" y="326" text-anchor="middle">100% long</text>
+<rect x="325.5" y="208.8" width="95.3" height="101.2" fill="#4e79a7"/>
+<text x="374.2" y="326" text-anchor="middle">10% short</text>
+<rect x="447.2" y="191.6" width="95.3" height="118.4" fill="#4e79a7"/>
+<text x="495.8" y="326" text-anchor="middle">10% long</text>
+<rect x="568.8" y="250.4" width="95.3" height="59.6" fill="#4e79a7"/>
+<text x="617.5" y="326" text-anchor="middle">1% short</text>
+<rect x="690.5" y="269.1" width="95.3" height="40.9" fill="#4e79a7"/>
+<text x="739.2" y="326" text-anchor="middle">1% long</text>
+<rect x="70" y="370" width="12" height="12" fill="#4e79a7"/><text x="88" y="380">p95 latency increase vs OFF (paired median)</text>
+</svg>
