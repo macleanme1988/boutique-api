@@ -15,3 +15,5 @@ rep,config,status
 2,on-s10-short,k6_exit_0
 2,on-s100-long,k6_exit_0
 2,off,k6_exit_0
+4,on-s100-short,k6_exit_0
+4,off,k6_exit_0
