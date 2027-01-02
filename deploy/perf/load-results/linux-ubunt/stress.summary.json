@@ -1,0 +1,21 @@
+{
+  "profile": "stress",
+  "maxvus": 20,
+  "quick": false,
+  "duration_ms": 510812.787147,
+  "requests": 42036,
+  "rps": 82.29238002200407,
+  "iterations": 8403,
+  "vus_max": 20,
+  "failed_rate": 0,
+  "checks_rate": 1,
+  "latency_ms": {
+    "avg": 146.9472094686944,
+    "min": 4.136826,
+    "p50": 133.740548,
+    "p90": 288.930514,
+    "p95": 350.06564725,
+    "p99": 465.9079531,
+    "max": 1099.568016
+  }
+}

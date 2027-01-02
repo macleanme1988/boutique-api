@@ -1,0 +1,21 @@
+{
+  "profile": "spike",
+  "maxvus": 20,
+  "quick": false,
+  "duration_ms": 265563.71807,
+  "requests": 18976,
+  "rps": 71.45554422083408,
+  "iterations": 3791,
+  "vus_max": 20,
+  "failed_rate": 0,
+  "checks_rate": 1,
+  "latency_ms": {
+    "avg": 91.1153924011911,
+    "min": 4.216838,
+    "p50": 33.4418265,
+    "p90": 239.865134,
+    "p95": 309.945775,
+    "p99": 433.93890375,
+    "max": 660.792618
+  }
+}
